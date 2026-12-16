@@ -1,0 +1,33 @@
+ION • Interactive anatomy
+The clothed surface portrait is based on Nina’s studio model.
+The other two views are illustrations fitted to its proportions, not a personal scan.
+
+Muscles, bones and outer surface
+Open Anatomy 3D v0.1.0 • https://github.com/MervinR07/open-anatomy-3d
+Anatomy: BodyParts3D © The Database Center for Life Science (CC BY 4.0);
+female organs: Human Reference Atlas 3D Reference Organs, HuBMAP (CC BY 4.0);
+female body: MakeHuman (CC0). Modified by open-anatomy-3d
+(https://github.com/MervinR07/open-anatomy-3d), CC BY 4.0.
+https://dbarchive.biosciencedbc.jp/data/bodyparts3d/LATEST/
+https://creativecommons.org/licenses/by/4.0/
+
+Brain and spinal cord
+Kristen Browne and Heidi Schlehlein, 2023. 3D Reference Organ Set for Female
+(United, Female v1.5), HuBMAP Human Reference Atlas (CC BY 4.0).
+https://doi.org/10.48539/HBM352.BTSQ.586
+Visible Human Project, US National Library of Medicine.
+
+Peripheral branches
+Z-Anatomy by Gauthier Kervyn and contributors (CC BY-SA 4.0)
+https://github.com/LluisV/Z-Anatomy
+and BodyParts3D © The Database Center for Life Science, Japan (CC BY-SA 2.1 Japan)
+https://dbarchive.biosciencedbc.jp/en/bodyparts3d/desc.html
+https://creativecommons.org/licenses/by-sa/2.1/jp/
+Additional credits include Brainder and White matter (University of Washington)
+and Cranial Nerves and Foramina (University of Dundee, CAHID, CC BY 4.0).
+
+Neural meshes adapted by Marrow, CC BY-SA 4.0
+https://marrow.akhan.me/downloads/ • https://marrow.akhan.me/credits/
+ION selected, refitted, simplified, compressed and recoloured the anatomical
+meshes. The adapted anatomy buffers (muscles, bones, nerves, outline) are
+distributed under CC BY-SA 4.0 • https://creativecommons.org/licenses/by-sa/4.0/

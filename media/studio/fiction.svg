@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="720" viewBox="0 0 480 720">
+ <defs><linearGradient id="foil" x2=".7" y2="1"><stop stop-color="#a1ebff"/><stop offset=".72" stop-color="#102e53"/><stop offset="1" stop-color="#070c26"/></linearGradient>
+ <linearGradient id="bg" x2=".6" y2="1"><stop stop-color="#102e53"/><stop offset=".68" stop-color="#070c26"/><stop offset="1" stop-color="#102e53"/></linearGradient></defs>
+ <path fill="url(#bg)" d="M0 0H480V720H0z"/><path d="M25 0V720M30 0V720M62 623H423M62 79H423" stroke="#a1ebff" opacity=".6"/>
+ <g font-family="Helvetica, sans-serif"><text x="63" y="152" fill="#a1ebff" font-size="74" letter-spacing="-3">Science</text><text x="63" y="220" fill="#a1ebff" font-size="74" letter-spacing="-3">Fiction</text></g>
+ <g fill="none" stroke="#a1ebff" stroke-width="1.8" transform="translate(242,423)"><circle r="89" fill="url(#foil)"/><ellipse rx="180" ry="28" transform="rotate(-28)" stroke-width="5"/><ellipse rx="152" ry="50" transform="rotate(-28)"/><ellipse rx="161" ry="58" transform="rotate(-23)"/><ellipse rx="170" ry="66" transform="rotate(-18)"/><ellipse rx="179" ry="74" transform="rotate(-13)"/><ellipse rx="188" ry="82" transform="rotate(-8)"/><ellipse rx="197" ry="90" transform="rotate(-3)"/><ellipse rx="206" ry="98" transform="rotate(2)"/></g>
+ <g font-family="monospace" font-size="17" letter-spacing="3" fill="#a1ebff"><text x="63" y="64">ION   /   01</text><text x="63" y="666">NINA   ·   COLLECTION</text></g></svg>
