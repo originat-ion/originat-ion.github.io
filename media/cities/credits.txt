@@ -1,0 +1,6 @@
+ION Space — decorative city silhouettes
+Hong Kong · existing ION Hong Kong district geometry (810000)
+Los Angeles · City of Los Angeles Bureau of Engineering https://data.lacity.org/d/brvb-jr45
+New York · NYC Department of City Planning https://data.cityofnewyork.us/d/gthc-hcne
+Seoul · Statistics Korea, 2013 via https://github.com/southkorea/seoul-maps
+Particle positions and brightness are artistic, not measurements of light, population, or location.
